@@ -56,6 +56,8 @@ Providing a `Section` that composes 2 or more sections and performs the mapping 
 
 I don't think this is possible now because the section itself is passed up the delegate chain and either a `===` is used or something else gets confused. I've tried it and got strange crashes so gave up. With the above delegate changes I would hope this would be possible.
 
+This could be part of where the [function builder API](https://github.com/composed-swift/ComposedUI/issues/7) is added.
+
 ---
 
 I would summarise the tasks to be:
